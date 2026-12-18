@@ -1,8 +1,8 @@
 class SimplyCppImage < Formula
     desc "C++20 wrapper around OpenCV for loading, saving, and processing images"
     homepage "https://github.com/roelofrossouw/simply-cpp-image"
-    url "https://github.com/roelofrossouw/simply-cpp-image/archive/refs/tags/v7.1.0.tar.gz"
-    sha256 "02d0bab2c943da2bdf902ce71137fcedfeec5dad05b81f3d576eb1973f347a07"
+    url "https://github.com/roelofrossouw/simply-cpp-image/archive/refs/tags/v7.2.1.tar.gz"
+    sha256 "20137f796a5d89f806baa8cbd237401df2bb5b6d49faa774e183a4dffe98d833"
     license "Apache-2.0"
 
     depends_on "cmake" => :build
